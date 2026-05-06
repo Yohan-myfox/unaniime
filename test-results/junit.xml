@@ -1,0 +1,854 @@
+<testsuites id="" name="" tests="28" failures="0" skipped="0" errors="13" time="216.090612">
+<testsuite name="accessibility.spec.js" timestamp="2026-05-06T09:57:34.138Z" hostname="chromium" tests="7" failures="0" skipped="0" time="310.206" errors="7">
+<testcase name="♿ Accessibilité - Unaniime › ✅ Navigation au clavier fonctionnelle" classname="accessibility.spec.js" time="41.812">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:18:3 › ♿ Accessibilité - Unaniime › ✅ Navigation au clavier fonctionnelle 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Images ont des alt text" classname="accessibility.spec.js" time="44.707">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:37:3 › ♿ Accessibilité - Unaniime › ✅ Images ont des alt text ─
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Contraste couleurs acceptable" classname="accessibility.spec.js" time="44.382">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:57:3 › ♿ Accessibilité - Unaniime › ✅ Contraste couleurs acceptable 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Headings hiérarchie correcte" classname="accessibility.spec.js" time="44.16">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:79:3 › ♿ Accessibilité - Unaniime › ✅ Headings hiérarchie correcte 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Landmarks structurels présents" classname="accessibility.spec.js" time="44.345">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:97:3 › ♿ Accessibilité - Unaniime › ✅ Landmarks structurels présents 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Focus visible sur éléments interactifs" classname="accessibility.spec.js" time="43.953">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:117:3 › ♿ Accessibilité - Unaniime › ✅ Focus visible sur éléments interactifs 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="♿ Accessibilité - Unaniime › ✅ Pas de CAPTCHA inaccessible" classname="accessibility.spec.js" time="46.847">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/video.webm]]
+
+[[ATTACHMENT|accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › accessibility.spec.js:132:3 › ♿ Accessibilité - Unaniime › ✅ Pas de CAPTCHA inaccessible 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="navigation.spec.js" timestamp="2026-05-06T09:57:34.138Z" hostname="chromium" tests="10" failures="0" skipped="0" time="387.999" errors="5">
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Page d&apos;accueil se charge correctement" classname="navigation.spec.js" time="46.997">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › navigation.spec.js:18:3 › 🧭 Navigation - Unaniime Studio › ✅ Page d'accueil se charge correctement 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load();
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Navigation menu visible" classname="navigation.spec.js" time="44.178">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › navigation.spec.js:28:3 › 🧭 Navigation - Unaniime Studio › ✅ Navigation menu visible 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load();
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Contenu principal présent" classname="navigation.spec.js" time="43.175">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › navigation.spec.js:38:3 › 🧭 Navigation - Unaniime Studio › ✅ Contenu principal présent 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load();
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Liens visibles sur la page" classname="navigation.spec.js" time="33.857">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › navigation.spec.js:54:3 › 🧭 Navigation - Unaniime Studio › ✅ Liens visibles sur la page 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load();
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Cliquer sur un lien change de page" classname="navigation.spec.js" time="47.841">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Navigation via lien
+============================================================
+
+  1️⃣ URL initiale: https://unaniime.com/
+
+  2️⃣ Cliquer sur lien aléatoire interne
+
+  3️⃣ URL après: https://unaniime.com/
+✅ [SUCCESS] Navigation via lien OK {}
+]]>
+</system-out>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Portfolio section disponible" classname="navigation.spec.js" time="33.731">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Portfolio/Projets
+============================================================
+✅ [INFO] Portfolio présent: false {}
+]]>
+</system-out>
+<system-err>
+<![CDATA[⚠️ [WARN] Portfolio non trouvé {}
+]]>
+</system-err>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Services section disponible" classname="navigation.spec.js" time="32.78">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Services
+============================================================
+✅ [INFO] Services présents: false {}
+✅ [SUCCESS] Vérification services complétée {}
+]]>
+</system-out>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Contact ou CTA visible" classname="navigation.spec.js" time="33.298">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: CTA/Contact
+============================================================
+✅ [INFO] CTA bouton: false {}
+✅ [INFO] Formulaire contact: false {}
+✅ [INFO] Nombre de sections: 2 {}
+✅ [SUCCESS] Sections de contenu trouvées {}
+]]>
+</system-out>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Header et Footer visibles" classname="navigation.spec.js" time="40.409">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+[[ATTACHMENT|navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/video.webm]]
+
+[[ATTACHMENT|navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded while running &quot;beforeEach&quot; hook." type="Error">
+<![CDATA[  [chromium] › navigation.spec.js:123:3 › 🧭 Navigation - Unaniime Studio › ✅ Header et Footer visibles 
+
+    Test timeout of 30000ms exceeded while running "beforeEach" hook.
+
+      10 |   let homePage;
+      11 |
+    > 12 |   test.beforeEach(async ({ page }) => {
+         |        ^
+      13 |     homePage = new HomePage(page);
+      14 |     await homePage.load();
+      15 |     await acceptCookies(page);
+        at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="🧭 Navigation - Unaniime Studio › ✅ Page scrollable et responsive" classname="navigation.spec.js" time="31.733">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Scroll & Layout
+============================================================
+
+  1️⃣ Scroller vers le bas
+✅ [INFO] Viewport: 1280x720 {}
+✅ [SUCCESS] Page scrollable et responsive {}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="performance.spec.js" timestamp="2026-05-06T09:57:34.138Z" hostname="chromium" tests="5" failures="0" skipped="0" time="170.501" errors="1">
+<testcase name="⚡ Performance - Unaniime › ✅ Mesurer Core Web Vitals" classname="performance.spec.js" time="29.304">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Core Web Vitals
+============================================================
+
+============================================================
+📌 📊 Core Web Vitals
+============================================================
+✅ [INFO] Core Web Vitals: { lcp: [32m'0'[39m, cls: [32m'0.000'[39m }
+✅ [SUCCESS] Core Web Vitals mesurés { lcp: [32m'0'[39m, cls: [32m'0.000'[39m }
+]]>
+</system-out>
+</testcase>
+<testcase name="⚡ Performance - Unaniime › ✅ Page charge en temps acceptable" classname="performance.spec.js" time="34.937">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Temps de chargement
+============================================================
+
+============================================================
+📌 ⚡ Métriques de Performance
+============================================================
+✅ [INFO] Core Metrics: {
+  domContentLoaded: [33m8.799999997019768[39m,
+  loadComplete: [33m11.300000011920929[39m,
+  domInteractive: [33m6414.20000000298[39m,
+  firstPaint: [33m1100[39m,
+  firstContentfulPaint: [33m1184[39m,
+  resourceCount: [33m130[39m
+}
+✅ [INFO] Métriques: {
+  domContentLoaded: [33m8.799999997019768[39m,
+  loadComplete: [33m11.300000011920929[39m,
+  domInteractive: [33m6414.20000000298[39m,
+  firstPaint: [33m1100[39m,
+  firstContentfulPaint: [33m1184[39m,
+  resourceCount: [33m130[39m
+}
+✅ [SUCCESS] DCL: 9ms ✅ {}
+✅ [SUCCESS] Load: 11ms ✅ {}
+]]>
+</system-out>
+</testcase>
+<testcase name="⚡ Performance - Unaniime › ✅ Mesurer Largest Contentful Paint" classname="performance.spec.js" time="38.818">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: LCP
+============================================================
+
+  1️⃣ Mesurer LCP (Largest Contentful Paint)
+✅ [SUCCESS] LCP mesuré { lcp: [1mnull[22m }
+✅ [SUCCESS] LCP mesuré { lcp: [1mnull[22m }
+
+[[ATTACHMENT|performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/video.webm]]
+
+[[ATTACHMENT|performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [chromium] › performance.spec.js:54:3 › ⚡ Performance - Unaniime › ✅ Mesurer Largest Contentful Paint 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="⚡ Performance - Unaniime › ✅ Ressources chargent rapidement" classname="performance.spec.js" time="33.242">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Temps ressources
+============================================================
+
+  1️⃣ Récupérer timing des ressources
+✅ [SUCCESS] Top 10 ressources lentes: [
+  {
+    name: [32m'https://unaniime.com/wp-content/uploads/2025/11/VDEF_SHOWREEL_2025.mp4'[39m,
+    duration: [32m'17646.30'[39m,
+    transferSize: [33m300[39m,
+    decodedBodySize: [33m0[39m
+  },
+  {
+    name: [32m'https://www.googletagmanager.com/gtag/js?id=GT-NNQNRG8V'[39m,
+    duration: [32m'1413.40'[39m,
+    transferSize: [33m0[39m,
+    decodedBodySize: [33m0[39m
+  },
+  {
+    name: [32m'https://unaniime.com/favicon.ico'[39m,
+    duration: [32m'1070.80'[39m,
+    transferSize: [33m756[39m,
+    decodedBodySize: [33m456[39m
+  },
+  {
+    name: [32m'https://unaniime.com/?wc-ajax=xoo_wsc_refresh_fragments'[39m,
+    duration: [32m'1062.00'[39m,
+    transferSize: [33m7126[39m,
+    decodedBodySize: [33m6826[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/cache/min/1/wp-content/plugins/woocommerce/asset'[39m,
+    duration: [32m'1018.10'[39m,
+    transferSize: [33m1579[39m,
+    decodedBodySize: [33m7527[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/cache/min/1/js/sdk-loader.js?ver=1774957095'[39m,
+    duration: [32m'1012.70'[39m,
+    transferSize: [33m1279[39m,
+    decodedBodySize: [33m2419[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommer'[39m,
+    duration: [32m'1003.40'[39m,
+    transferSize: [33m1832[39m,
+    decodedBodySize: [33m4131[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cooki'[39m,
+    duration: [32m'1002.20'[39m,
+    transferSize: [33m1133[39m,
+    decodedBodySize: [33m1720[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jqu'[39m,
+    duration: [32m'999.30'[39m,
+    transferSize: [33m3837[39m,
+    decodedBodySize: [33m9636[39m
+  },
+  {
+    name: [32m'https://unaniime.com/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz'[39m,
+    duration: [32m'923.30'[39m,
+    transferSize: [33m11246[39m,
+    decodedBodySize: [33m42051[39m
+  }
+]
+✅ [SUCCESS] Top 10 ressources lentes analysées {}
+]]>
+</system-out>
+</testcase>
+<testcase name="⚡ Performance - Unaniime › ✅ Pas de ressources bloquantes" classname="performance.spec.js" time="34.2">
+<system-out>
+<![CDATA[
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+============================================================
+📌 Test: Ressources bloquantes
+============================================================
+✅ [INFO]   - https://unaniime.com/wp-content/uploads/2025/11/VDEF_SHOWREE: 15859ms {}
+✅ [INFO]   - https://unaniime.com/wp-content/uploads/2024/01/VISU-7-_morp: 1072ms {}
+✅ [INFO]   - https://unaniime.com/?wc-ajax=xoo_wsc_refresh_fragments: 1062ms {}
+✅ [INFO]   - https://unaniime.com/favicon.ico: 1099ms {}
+]]>
+</system-out>
+<system-err>
+<![CDATA[⚠️ [WARN] Ressources > 1000ms: 4 {}
+]]>
+</system-err>
+</testcase>
+</testsuite>
+<testsuite name="responsive.spec.js" timestamp="2026-05-06T09:57:34.138Z" hostname="chromium" tests="6" failures="0" skipped="0" time="114.455" errors="0">
+<testcase name="📱 Responsive - Unaniime › ✅ Page responsive - Mobile (375x667)" classname="responsive.spec.js" time="23.733">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Mobile Layout
+============================================================
+✅ [INFO] Viewport défini: 375x667 {}
+
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+  1️⃣ Vérifier layout
+
+  2️⃣ Vérifier header
+✅ [INFO] Header visible: true {}
+
+  3️⃣ Vérifier pas d'overflow
+✅ [INFO] Overflow horizontal: false {}
+✅ [SUCCESS] Mobile layout OK {}
+]]>
+</system-out>
+</testcase>
+<testcase name="📱 Responsive - Unaniime › ✅ Page responsive - Tablet (768x1024)" classname="responsive.spec.js" time="31.95">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Tablet Layout
+============================================================
+✅ [INFO] Viewport défini: 768x1024 {}
+
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+  1️⃣ Vérifier layout
+
+  2️⃣ Vérifier header
+✅ [INFO] Header visible: true {}
+
+  3️⃣ Vérifier pas d'overflow
+✅ [INFO] Overflow horizontal: false {}
+✅ [SUCCESS] Tablet layout OK {}
+]]>
+</system-out>
+</testcase>
+<testcase name="📱 Responsive - Unaniime › ✅ Page responsive - Desktop (1920x1080)" classname="responsive.spec.js" time="20.913">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Desktop Layout
+============================================================
+✅ [INFO] Viewport défini: 1920x1080 {}
+
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+  1️⃣ Vérifier layout
+
+  2️⃣ Vérifier header
+✅ [INFO] Header visible: true {}
+
+  3️⃣ Vérifier pas d'overflow
+✅ [INFO] Overflow horizontal: false {}
+✅ [SUCCESS] Desktop layout OK {}
+]]>
+</system-out>
+</testcase>
+<testcase name="📱 Responsive - Unaniime › ✅ Menu navigation sur mobile" classname="responsive.spec.js" time="22.669">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Menu mobile
+============================================================
+
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+  1️⃣ Vérifier menu présent
+✅ [INFO] Menu visible: false {}
+✅ [SUCCESS] Menu mobile OK {}
+]]>
+</system-out>
+</testcase>
+<testcase name="📱 Responsive - Unaniime › ✅ Images responsive" classname="responsive.spec.js" time="12.459">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Images responsive
+============================================================
+
+  1️⃣ Accepter cookies
+✅ [SUCCESS] Cookies acceptés {}
+
+  1️⃣ Analyser images
+✅ [INFO] Images trouvées: 47 {}
+✅ [INFO] Image 0: ❌ - https://unaniime.com/wp-content/uploads/ {}
+✅ [INFO] Image 1: ❌ - https://unaniime.com/wp-content/uploads/ {}
+✅ [INFO] Image 2: ❌ - data:image/png;base64,iVBORw0KGgoAAAANSU {}
+✅ [SUCCESS] Images analysées {}
+]]>
+</system-out>
+</testcase>
+<testcase name="📱 Responsive - Unaniime › ✅ Pas d&apos;éléments cachés non intentionnels" classname="responsive.spec.js" time="2.731">
+<system-out>
+<![CDATA[
+============================================================
+📌 Test: Éléments cachés
+============================================================
+✅ [INFO] Mobile: 1 éléments cachés {}
+✅ [INFO] Tablet: 1 éléments cachés {}
+✅ [SUCCESS] Éléments cachés analysés {}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

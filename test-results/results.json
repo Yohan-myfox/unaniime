@@ -1,0 +1,2075 @@
+{
+  "config": {
+    "configFile": "/Users/yohan/Desktop/Projet Perso/Unaniime/playwright.config.js",
+    "rootDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 1800000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "accessibility.spec.js",
+      "file": "accessibility.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "♿ Accessibilité - Unaniime",
+          "file": "accessibility.spec.js",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "✅ Navigation au clavier fonctionnelle",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 41812,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.348Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-3284b-on-au-clavier-fonctionnelle-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-3cac9e540086c2f564a4",
+              "file": "accessibility.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "✅ Images ont des alt text",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 44707,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.115Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-049fe-e-✅-Images-ont-des-alt-text-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-c9dc220f6e335a42135b",
+              "file": "accessibility.spec.js",
+              "line": 37,
+              "column": 3
+            },
+            {
+              "title": "✅ Contraste couleurs acceptable",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 44382,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.333Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f5662-ntraste-couleurs-acceptable-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-2e785a2606719f2c12dd",
+              "file": "accessibility.spec.js",
+              "line": 57,
+              "column": 3
+            },
+            {
+              "title": "✅ Headings hiérarchie correcte",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 44160,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.314Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-40f22-eadings-hiérarchie-correcte-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-3de6e3f228c9e2c7fbe0",
+              "file": "accessibility.spec.js",
+              "line": 79,
+              "column": 3
+            },
+            {
+              "title": "✅ Landmarks structurels présents",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 44345,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.496Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-11caa-dmarks-structurels-présents-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-bfc46853057b3a78b885",
+              "file": "accessibility.spec.js",
+              "line": 97,
+              "column": 3
+            },
+            {
+              "title": "✅ Focus visible sur éléments interactifs",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "timedOut",
+                      "duration": 43953,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:57:38.297Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-ff5e5-le-sur-éléments-interactifs-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-a544fa5516dac381f654",
+              "file": "accessibility.spec.js",
+              "line": 117,
+              "column": 3
+            },
+            {
+              "title": "✅ Pas de CAPTCHA inaccessible",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 3,
+                      "status": "timedOut",
+                      "duration": 46847,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load().catch(() => Logger.warn('Load timeout'));\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:58:33.143Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/accessibility-♿-Accessibil-f0d54-Pas-de-CAPTCHA-inaccessible-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/accessibility.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d316df4bad39fab891ed-eb2edf74b288f225a3da",
+              "file": "accessibility.spec.js",
+              "line": 132,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "navigation.spec.js",
+      "file": "navigation.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "🧭 Navigation - Unaniime Studio",
+          "file": "navigation.spec.js",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "✅ Page d'accueil se charge correctement",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 5,
+                      "status": "timedOut",
+                      "duration": 46997,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:58:34.064Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---758e0-ueil-se-charge-correctement-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-e3e620ae1a42d451093f",
+              "file": "navigation.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "✅ Navigation menu visible",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 44178,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:58:37.087Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---ee127-o-✅-Navigation-menu-visible-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-31dcf38d4714872750e8",
+              "file": "navigation.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "✅ Contenu principal présent",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 43175,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:58:37.005Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---554a7-✅-Contenu-principal-présent-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-14264ac53caba35a9d7f",
+              "file": "navigation.spec.js",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "✅ Liens visibles sur la page",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 33857,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:58:44.652Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---3f3ac--Liens-visibles-sur-la-page-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-7b83b16bb7ecaf2e9656",
+              "file": "navigation.spec.js",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "✅ Cliquer sur un lien change de page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 47841,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Navigation via lien\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ URL initiale: https://unaniime.com/\n"
+                        },
+                        {
+                          "text": "\n  2️⃣ Cliquer sur lien aléatoire interne\n"
+                        },
+                        {
+                          "text": "\n  3️⃣ URL après: https://unaniime.com/\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Navigation via lien OK {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:00.898Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-0ec71e58e10b53f26ef3",
+              "file": "navigation.spec.js",
+              "line": 64,
+              "column": 3
+            },
+            {
+              "title": "✅ Portfolio section disponible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 33731,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Portfolio/Projets\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Portfolio présent: false {}\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "⚠️ [WARN] Portfolio non trouvé {}\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:31.703Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-630ab1a55a4a23e61d39",
+              "file": "navigation.spec.js",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "✅ Services section disponible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 32780,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Services\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Services présents: false {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Vérification services complétée {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:31.849Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-97703337d8613ef03243",
+              "file": "navigation.spec.js",
+              "line": 97,
+              "column": 3
+            },
+            {
+              "title": "✅ Contact ou CTA visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 33298,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: CTA/Contact\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] CTA bouton: false {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Formulaire contact: false {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Nombre de sections: 2 {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Sections de contenu trouvées {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:32.073Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-e11a94cfb217be6632c3",
+              "file": "navigation.spec.js",
+              "line": 106,
+              "column": 3
+            },
+            {
+              "title": "✅ Header et Footer visibles",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 40409,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8",
+                        "location": {
+                          "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                          "column": 8,
+                          "line": 12
+                        },
+                        "snippet": "  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                            "column": 8,
+                            "line": 12
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n  10 |   let homePage;\n  11 |\n> 12 |   test.beforeEach(async ({ page }) => {\n     |        ^\n  13 |     homePage = new HomePage(page);\n  14 |     await homePage.load();\n  15 |     await acceptCookies(page);\n    at /Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js:12:8"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:35.733Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/navigation-🧭-Navigation---c00f4-✅-Header-et-Footer-visibles-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/yohan/Desktop/Projet Perso/Unaniime/tests/specs/navigation.spec.js",
+                        "column": 8,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-e4a82783b7989e750737",
+              "file": "navigation.spec.js",
+              "line": 123,
+              "column": 3
+            },
+            {
+              "title": "✅ Page scrollable et responsive",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 31733,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Scroll & Layout\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Scroller vers le bas\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Viewport: 1280x720 {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Page scrollable et responsive {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T09:59:55.207Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ce7c070a851ea64285fd-d82e94c1cc3485ef0f57",
+              "file": "navigation.spec.js",
+              "line": 135,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "performance.spec.js",
+      "file": "performance.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "⚡ Performance - Unaniime",
+          "file": "performance.spec.js",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "✅ Mesurer Core Web Vitals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 29304,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Core Web Vitals\n============================================================\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 📊 Core Web Vitals\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Core Web Vitals: { lcp: \u001b[32m'0'\u001b[39m, cls: \u001b[32m'0.000'\u001b[39m }\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Core Web Vitals mesurés { lcp: \u001b[32m'0'\u001b[39m, cls: \u001b[32m'0.000'\u001b[39m }\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:01.472Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0395ec5c307b4a8c0388-01ac10261c907736c914",
+              "file": "performance.spec.js",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "✅ Page charge en temps acceptable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 34937,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Temps de chargement\n============================================================\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 ⚡ Métriques de Performance\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Core Metrics: {\n  domContentLoaded: \u001b[33m8.799999997019768\u001b[39m,\n  loadComplete: \u001b[33m11.300000011920929\u001b[39m,\n  domInteractive: \u001b[33m6414.20000000298\u001b[39m,\n  firstPaint: \u001b[33m1100\u001b[39m,\n  firstContentfulPaint: \u001b[33m1184\u001b[39m,\n  resourceCount: \u001b[33m130\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Métriques: {\n  domContentLoaded: \u001b[33m8.799999997019768\u001b[39m,\n  loadComplete: \u001b[33m11.300000011920929\u001b[39m,\n  domInteractive: \u001b[33m6414.20000000298\u001b[39m,\n  firstPaint: \u001b[33m1100\u001b[39m,\n  firstContentfulPaint: \u001b[33m1184\u001b[39m,\n  resourceCount: \u001b[33m130\u001b[39m\n}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] DCL: 9ms ✅ {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Load: 11ms ✅ {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:07.342Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0395ec5c307b4a8c0388-b86f963001a05c0bc516",
+              "file": "performance.spec.js",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "✅ Mesurer Largest Contentful Paint",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 5,
+                      "status": "timedOut",
+                      "duration": 38818,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: LCP\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Mesurer LCP (Largest Contentful Paint)\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] LCP mesuré { lcp: \u001b[1mnull\u001b[22m }\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] LCP mesuré { lcp: \u001b[1mnull\u001b[22m }\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:07.855Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/yohan/Desktop/Projet Perso/Unaniime/test-results/performance-⚡-Performance--5b785-er-Largest-Contentful-Paint-chromium/error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0395ec5c307b4a8c0388-2242a8a35f05020b2598",
+              "file": "performance.spec.js",
+              "line": 54,
+              "column": 3
+            },
+            {
+              "title": "✅ Ressources chargent rapidement",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 33242,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Temps ressources\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Récupérer timing des ressources\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Top 10 ressources lentes: [\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/uploads/2025/11/VDEF_SHOWREEL_2025.mp4'\u001b[39m,\n    duration: \u001b[32m'17646.30'\u001b[39m,\n    transferSize: \u001b[33m300\u001b[39m,\n    decodedBodySize: \u001b[33m0\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://www.googletagmanager.com/gtag/js?id=GT-NNQNRG8V'\u001b[39m,\n    duration: \u001b[32m'1413.40'\u001b[39m,\n    transferSize: \u001b[33m0\u001b[39m,\n    decodedBodySize: \u001b[33m0\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/favicon.ico'\u001b[39m,\n    duration: \u001b[32m'1070.80'\u001b[39m,\n    transferSize: \u001b[33m756\u001b[39m,\n    decodedBodySize: \u001b[33m456\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/?wc-ajax=xoo_wsc_refresh_fragments'\u001b[39m,\n    duration: \u001b[32m'1062.00'\u001b[39m,\n    transferSize: \u001b[33m7126\u001b[39m,\n    decodedBodySize: \u001b[33m6826\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/cache/min/1/wp-content/plugins/woocommerce/asset'\u001b[39m,\n    duration: \u001b[32m'1018.10'\u001b[39m,\n    transferSize: \u001b[33m1579\u001b[39m,\n    decodedBodySize: \u001b[33m7527\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/cache/min/1/js/sdk-loader.js?ver=1774957095'\u001b[39m,\n    duration: \u001b[32m'1012.70'\u001b[39m,\n    transferSize: \u001b[33m1279\u001b[39m,\n    decodedBodySize: \u001b[33m2419\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommer'\u001b[39m,\n    duration: \u001b[32m'1003.40'\u001b[39m,\n    transferSize: \u001b[33m1832\u001b[39m,\n    decodedBodySize: \u001b[33m4131\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cooki'\u001b[39m,\n    duration: \u001b[32m'1002.20'\u001b[39m,\n    transferSize: \u001b[33m1133\u001b[39m,\n    decodedBodySize: \u001b[33m1720\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jqu'\u001b[39m,\n    duration: \u001b[32m'999.30'\u001b[39m,\n    transferSize: \u001b[33m3837\u001b[39m,\n    decodedBodySize: \u001b[33m9636\u001b[39m\n  },\n  {\n    name: \u001b[32m'https://unaniime.com/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz'\u001b[39m,\n    duration: \u001b[32m'923.30'\u001b[39m,\n    transferSize: \u001b[33m11246\u001b[39m,\n    decodedBodySize: \u001b[33m42051\u001b[39m\n  }\n]\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Top 10 ressources lentes analysées {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:09.099Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0395ec5c307b4a8c0388-5cdcfb3826c5f165debd",
+              "file": "performance.spec.js",
+              "line": 63,
+              "column": 3
+            },
+            {
+              "title": "✅ Pas de ressources bloquantes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 34200,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n============================================================\n📌 Test: Ressources bloquantes\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO]   - https://unaniime.com/wp-content/uploads/2025/11/VDEF_SHOWREE: 15859ms {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO]   - https://unaniime.com/wp-content/uploads/2024/01/VISU-7-_morp: 1072ms {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO]   - https://unaniime.com/?wc-ajax=xoo_wsc_refresh_fragments: 1062ms {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO]   - https://unaniime.com/favicon.ico: 1099ms {}\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "⚠️ [WARN] Ressources > 1000ms: 4 {}\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:27.197Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0395ec5c307b4a8c0388-78bbc6bb9918c707f375",
+              "file": "performance.spec.js",
+              "line": 74,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.js",
+      "file": "responsive.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "📱 Responsive - Unaniime",
+          "file": "responsive.spec.js",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "✅ Page responsive - Mobile (375x667)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 23733,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Mobile Layout\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Viewport défini: 375x667 {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Vérifier layout\n"
+                        },
+                        {
+                          "text": "\n  2️⃣ Vérifier header\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Header visible: true {}\n"
+                        },
+                        {
+                          "text": "\n  3️⃣ Vérifier pas d'overflow\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Overflow horizontal: false {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Mobile layout OK {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:30.773Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-41a94bee3e63f0579f48",
+              "file": "responsive.spec.js",
+              "line": 17,
+              "column": 5
+            },
+            {
+              "title": "✅ Page responsive - Tablet (768x1024)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 31950,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Tablet Layout\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Viewport défini: 768x1024 {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Vérifier layout\n"
+                        },
+                        {
+                          "text": "\n  2️⃣ Vérifier header\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Header visible: true {}\n"
+                        },
+                        {
+                          "text": "\n  3️⃣ Vérifier pas d'overflow\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Overflow horizontal: false {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Tablet layout OK {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:31.246Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-8ee91267b239eb7cd29b",
+              "file": "responsive.spec.js",
+              "line": 17,
+              "column": 5
+            },
+            {
+              "title": "✅ Page responsive - Desktop (1920x1080)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 20913,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Desktop Layout\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Viewport défini: 1920x1080 {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Vérifier layout\n"
+                        },
+                        {
+                          "text": "\n  2️⃣ Vérifier header\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Header visible: true {}\n"
+                        },
+                        {
+                          "text": "\n  3️⃣ Vérifier pas d'overflow\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Overflow horizontal: false {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Desktop layout OK {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:42.426Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-5abf4fc870cd4a382c47",
+              "file": "responsive.spec.js",
+              "line": 17,
+              "column": 5
+            },
+            {
+              "title": "✅ Menu navigation sur mobile",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 22669,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Menu mobile\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Vérifier menu présent\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Menu visible: false {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Menu mobile OK {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:43.446Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-418ebdeb0daab4c8bddf",
+              "file": "responsive.spec.js",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "✅ Images responsive",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 12459,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Images responsive\n============================================================\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Accepter cookies\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Cookies acceptés {}\n"
+                        },
+                        {
+                          "text": "\n  1️⃣ Analyser images\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Images trouvées: 47 {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Image 0: ❌ - https://unaniime.com/wp-content/uploads/ {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Image 1: ❌ - https://unaniime.com/wp-content/uploads/ {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Image 2: ❌ - data:image/png;base64,iVBORw0KGgoAAAANSU {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Images analysées {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:00:54.618Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-ed9438f220e502862fa3",
+              "file": "responsive.spec.js",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "✅ Pas d'éléments cachés non intentionnels",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 2731,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n============================================================\n📌 Test: Éléments cachés\n============================================================\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Mobile: 1 éléments cachés {}\n"
+                        },
+                        {
+                          "text": "✅ [INFO] Tablet: 1 éléments cachés {}\n"
+                        },
+                        {
+                          "text": "✅ [SUCCESS] Éléments cachés analysés {}\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-06T10:01:03.298Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-1ab427d1fe1b5dfd5cb6",
+              "file": "responsive.spec.js",
+              "line": 104,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-06T09:57:33.985Z",
+    "duration": 216090.612,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 13,
+    "flaky": 0
+  }
+}

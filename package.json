@@ -1,0 +1,29 @@
+{
+  "name": "tpo6juin",
+  "version": "1.0.0",
+  "description": "Unaniime.com comprehensive testing suite",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:chrome": "playwright test --project=chromium",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://unaniime.com"
+  },
+  "keywords": [
+    "testing",
+    "playwright",
+    "e2e",
+    "unaniime"
+  ],
+  "author": "Yohan",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "axe-playwright": "^1.2.3"
+  }
+}

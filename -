@@ -1,0 +1,6 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://unaniime.com/');
+  await page.getByRole('button', { name: 'Accepter' }).click();
+});
